@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3868dba6dfe3a74a34694be050ac3f4e",
+    "content-hash": "75fbcd1af4b46b6a9a0036f52800e6aa",
     "packages": [
         {
             "name": "composer/installers",
@@ -1451,6 +1451,24 @@
             },
             "type": "wordpress-plugin",
             "homepage": "https://wordpress.org/plugins/api-for-htmx/"
+        },
+        {
+            "name": "wpackagist-plugin/disable-comments",
+            "version": "2.9.3",
+            "source": {
+                "type": "svn",
+                "url": "https://plugins.svn.wordpress.org/disable-comments/",
+                "reference": "tags/2.9.3"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://downloads.wordpress.org/plugin/disable-comments.2.9.3.zip"
+            },
+            "require": {
+                "composer/installers": "^1.0 || ^2.0"
+            },
+            "type": "wordpress-plugin",
+            "homepage": "https://wordpress.org/plugins/disable-comments/"
         },
         {
             "name": "wpackagist-plugin/disable-gutenberg",
